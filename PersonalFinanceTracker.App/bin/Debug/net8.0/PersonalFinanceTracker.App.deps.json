@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "PersonalFinanceTracker.App/1.0.0": {
+        "dependencies": {
+          "PersonalFinanceTracker.Core": "1.0.0"
+        },
+        "runtime": {
+          "PersonalFinanceTracker.App.dll": {}
+        }
+      },
+      "PersonalFinanceTracker.Core/1.0.0": {
+        "runtime": {
+          "PersonalFinanceTracker.Core.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PersonalFinanceTracker.App/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PersonalFinanceTracker.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
